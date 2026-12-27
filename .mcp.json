@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "dial0": {
+            "type": "http",
+            "url": "https://app.dial0.chat/api/mcp"
+        }
+    }
+}

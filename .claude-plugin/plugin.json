@@ -1,0 +1,19 @@
+{
+    "name": "dial0",
+    "displayName": "dial0",
+    "version": "1.0.0",
+    "description": "Ask about your dial0 customer support conversations and calls, and edit your help center pages from Claude.",
+    "author": {
+        "name": "Cafenono",
+        "email": "support@dial0.chat",
+        "url": "https://dial0.chat"
+    },
+    "homepage": "https://developers.dial0.chat/mcp",
+    "license": "MIT",
+    "keywords": ["dial0", "customer support", "help center", "live chat", "call center", "고객 상담", "고객센터"],
+    "icon": "./icon.png",
+    "documentationUrl": "https://developers.dial0.chat/mcp",
+    "supportUrl": "https://help.dial0.chat",
+    "privacyPolicyUrl": "https://dial0.chat/privacy.html",
+    "termsOfServiceUrl": "https://dial0.chat/terms.html"
+}
