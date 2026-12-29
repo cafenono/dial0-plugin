@@ -5,6 +5,8 @@ description: Report on customer support in dial0. Use when the user asks about s
 
 Use the dial0 tools `get_conversation_report` (chats and messages) and `get_call_report` (inbound phone calls).
 
+The user may have connected several dial0 workspaces. Call `list_workspaces` first. If it returns more than one, pass the `id` of the one the user means as `workspace` on every call, and name the workspace in the answer. If the user means all of them or compares them, call the tools once for each. If it isn't clear, ask.
+
 1. Settle the dates. Both tools need `from` and `to` as `YYYY-MM-DD`, include both days, and use the workspace time zone returned as `timezone`. If the user gave no period, use the last 7 full days and say so. One call covers up to 93 days, so split longer periods.
 2. Call only what the question needs. For a general support report, call both. If the workspace has no calls in the period, leave the call section out.
 3. To say whether something went up or down, call the same tool for the previous period of the same length.

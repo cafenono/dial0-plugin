@@ -5,6 +5,8 @@ description: Change the design or add pages in a dial0 help center. Use when the
 
 Edits go to a draft that visitors can't see. Publishing is a separate step.
 
+The user may have connected several dial0 workspaces. Call `list_workspaces` first. If it returns more than one, ask which one unless the user named it, and pass its `id` as `workspace` on every call.
+
 1. Call `list_help_centers`. If there is more than one, ask which one the user means.
 2. Call `get_help_page_guide` once before the first edit. It has the template syntax and limits.
 3. Call `get_help_page` for the page: `home`, `article`, or the name of an added page. Keep the `version` it returns.
